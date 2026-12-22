@@ -46,8 +46,8 @@ class SnippetPreview {
     this.inputFallbackTitleEl = SnippetPreview._findInputFallback('title', this.titleEl);
     this.inputFallbackDescriptionEl = SnippetPreview._findInputFallback('description', this.titleEl);
 
-    if (!this.inputSeoTitleEl || !this.checkboxTitleOnlyEl || !this.inputSeoDescriptionEl) return;
-    this.titleOnly = this.checkboxTitleOnlyEl.checked;
+    if (!this.inputSeoTitleEl || !this.inputSeoDescriptionEl) return;
+    this.titleOnly = this.checkboxTitleOnlyEl?.checked ?? false;
 
     // Meter config & refs
     const meterEl = widget.querySelector('.js-seo-meter');
@@ -67,7 +67,7 @@ class SnippetPreview {
 
     // Listeners
     this.inputSeoTitleEl.addEventListener('input', () => this._render(), { passive: true });
-    this.checkboxTitleOnlyEl.addEventListener('change', () => { this.titleOnly = this.checkboxTitleOnlyEl.checked; this._render(); });
+    this.checkboxTitleOnlyEl?.addEventListener('change', () => { this.titleOnly = this.checkboxTitleOnlyEl.checked; this._render(); });
     this.inputSeoDescriptionEl.addEventListener('input', () => {
       SnippetPreview._updateDescription(this.inputSeoDescriptionEl, this.inputFallbackDescriptionEl, this.descEl);
     });
