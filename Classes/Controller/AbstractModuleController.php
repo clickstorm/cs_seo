@@ -168,8 +168,9 @@ abstract class AbstractModuleController extends ActionController
             $permsClause = GlobalsUtility::getBackendUser()->getPagePermsClause(Permission::PAGE_SHOW);
             // @extensionScannerIgnoreLine
             $metaInfo = BackendUtility::readPageAccess($this->recordId, $permsClause);
-
-            $this->moduleTemplate->getDocHeaderComponent()->setPageBreadcrumb($metaInfo);
+            if (is_array($metaInfo)) {
+                $this->moduleTemplate->getDocHeaderComponent()->setPageBreadcrumb($metaInfo);
+            }
         }
 
         if (count(static::$menuActions) > 1) {
