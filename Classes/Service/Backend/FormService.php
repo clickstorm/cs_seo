@@ -117,7 +117,7 @@ class FormService
 
             $formData['fieldListToRender'] = $columns;
 
-            $formData['renderType'] = 'outerWrapContainer';
+            $formData['renderType'] = 'formWrapContainer';
             $formResult = $nodeFactory->create($formData)->render();
 
             $html = $formResult['html'];
