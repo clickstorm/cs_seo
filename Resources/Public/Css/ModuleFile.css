@@ -31,6 +31,13 @@
     order: 10;
   }
 }
+@media screen and (min-width: 1201px) {
+  .csseo-card__col--image {
+    align-self: flex-start;
+    position: sticky;
+    top: 1rem;
+  }
+}
 .csseo-card__image {
   background: #fff;
   border: 1px solid rgba(0, 0, 0, 0.25);
@@ -53,6 +60,10 @@
 }
 .csseo-card__form h1 {
   display: none;
+}
+.csseo-card__form [data-alt-text-status] > span:not([hidden]) {
+  display: block;
+  margin-top: 0.5rem;
 }
 .csseo-card__form .formengine-field-item-description {
   display: none;

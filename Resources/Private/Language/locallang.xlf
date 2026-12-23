@@ -3,6 +3,42 @@
 	<file source-language="en" datatype="plaintext" original="EXT:cs_seo/Resources/Private/Language/locallang.xlf" date="2026-03-17T14:31:27Z" product-name="cs_seo">
 		<header/>
 		<body>
+			<trans-unit id="module.file.ai.heading" resname="module.file.ai.heading">
+				<source>AI alt text suggestions</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.help" resname="module.file.ai.help">
+				<source>The image is sent to an AI service to create the suggestions.</source>
+			</trans-unit>
+			<trans-unit id="module.file.editMetadata" resname="module.file.editMetadata">
+				<source>Edit file metadata "%s"</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.generate" resname="module.file.ai.generate">
+				<source>Generate alt text suggestions</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.loading" resname="module.file.ai.loading">
+				<source>Generating suggestions...</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.use" resname="module.file.ai.use">
+				<source>Use this suggestion</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.ready" resname="module.file.ai.ready">
+				<source>Five suggestions generated. Choose a suggestion below.</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.selected" resname="module.file.ai.selected">
+				<source>Suggestion copied to the alt text field. Save the form to apply your changes.</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.accessDenied" resname="module.file.ai.error.accessDenied">
+				<source>You do not have permission to generate alt text for this file.</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.unavailable" resname="module.file.ai.error.unavailable">
+				<source>AiM is not available. Please contact your administrator.</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.invalidFile" resname="module.file.ai.error.invalidFile">
+				<source>The image is invalid, missing or no longer accessible.</source>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.generationFailed" resname="module.file.ai.error.generationFailed">
+				<source>Alt text suggestions could not be generated. Please try again or ask your administrator to check the AiM configuration, permissions, limits and request log.</source>
+			</trans-unit>
 			<trans-unit id="form.error.accessDenied" resname="form.error.accessDenied">
 				<source>You do not have permission to edit this record.</source>
 			</trans-unit>

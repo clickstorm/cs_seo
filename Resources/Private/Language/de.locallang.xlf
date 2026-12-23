@@ -3,6 +3,54 @@
 	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:cs_seo/Resources/Private/Language/locallang.xlf" date="2026-03-17T14:31:27Z" product-name="cs_seo">
 		<header/>
 		<body>
+			<trans-unit id="module.file.ai.heading" resname="module.file.ai.heading">
+				<source>AI alt text suggestions</source>
+				<target>KI-Vorschläge für den Alt-Text</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.help" resname="module.file.ai.help">
+				<source>The image is sent to an AI service to create the suggestions.</source>
+				<target>Zur Erstellung der Vorschläge wird das Bild an einen KI-Dienst gesendet.</target>
+			</trans-unit>
+			<trans-unit id="module.file.editMetadata" resname="module.file.editMetadata">
+				<source>Edit file metadata "%s"</source>
+				<target>Dateimetadaten bearbeiten "%s"</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.generate" resname="module.file.ai.generate">
+				<source>Generate alt text suggestions</source>
+				<target>Alt-Text-Vorschläge erzeugen</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.loading" resname="module.file.ai.loading">
+				<source>Generating suggestions...</source>
+				<target>Vorschläge werden generiert...</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.use" resname="module.file.ai.use">
+				<source>Use this suggestion</source>
+				<target>Diesen Vorschlag übernehmen</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.ready" resname="module.file.ai.ready">
+				<source>Five suggestions generated. Choose a suggestion below.</source>
+				<target>Fünf Vorschläge wurden generiert. Wählen Sie unten einen Vorschlag aus.</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.selected" resname="module.file.ai.selected">
+				<source>Suggestion copied to the alt text field. Save the form to apply your changes.</source>
+				<target>Vorschlag ins Alt-Text-Feld kopiert. Speichern Sie das Formular, um die Änderungen zu übernehmen.</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.accessDenied" resname="module.file.ai.error.accessDenied">
+				<source>You do not have permission to generate alt text for this file.</source>
+				<target>Sie haben keine Berechtigung, für diese Datei Alt-Texte zu generieren.</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.unavailable" resname="module.file.ai.error.unavailable">
+				<source>AiM is not available. Please contact your administrator.</source>
+				<target>AiM ist nicht verfügbar. Bitte wenden Sie sich an Ihre Administration.</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.invalidFile" resname="module.file.ai.error.invalidFile">
+				<source>The image is invalid, missing or no longer accessible.</source>
+				<target>Das Bild ist ungültig, fehlt oder ist nicht mehr zugänglich.</target>
+			</trans-unit>
+			<trans-unit id="module.file.ai.error.generationFailed" resname="module.file.ai.error.generationFailed">
+				<source>Alt text suggestions could not be generated. Please try again or ask your administrator to check the AiM configuration, permissions, limits and request log.</source>
+				<target>Die Alt-Text-Vorschläge konnten nicht generiert werden. Versuchen Sie es erneut oder lassen Sie die AiM-Konfiguration, Berechtigungen, Limits und das Anfrageprotokoll durch Ihre Administration prüfen.</target>
+			</trans-unit>
 			<trans-unit id="form.error.accessDenied" resname="form.error.accessDenied">
 				<source>You do not have permission to edit this record.</source>
 				<target>Sie haben keine Berechtigung, diesen Datensatz zu bearbeiten.</target>

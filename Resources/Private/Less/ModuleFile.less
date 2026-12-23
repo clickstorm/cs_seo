@@ -30,6 +30,14 @@
                 order: 10;
             }
         }
+
+        &--image {
+            @media screen and (min-width: 1201px) {
+                align-self: flex-start;
+                position: sticky;
+                top: 1rem;
+            }
+        }
     }
 
     &__image {
@@ -59,6 +67,10 @@
         }
         .formengine-field-item-description {
             display: none;
+        }
+        [data-alt-text-status] > span:not([hidden]) {
+            display: block;
+            margin-top: .5rem;
         }
     }
 }

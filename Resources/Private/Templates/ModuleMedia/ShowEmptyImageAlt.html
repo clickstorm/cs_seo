@@ -34,11 +34,32 @@
                                     <f:form.hidden value="{offset}" name="offset"/>
                                     <f:form.hidden name="uid" value="{image.originalResource.uid}"/>
                                     <f:form.hidden respectSubmittedDataValue="0" name="uid" value="{image.originalResource.uid}"/>
-                                    <h4 class="csseo-card__headline">Edit File Metadata "{image.originalResource.name}"</h4>
+                                    <h4 class="csseo-card__headline"><f:translate key="module.file.editMetadata" extensionName="cs_seo" arguments="{0: image.originalResource.name}"/></h4>
                                     {editForm -> f:format.raw()}
+                                    <f:if condition="{aiAltTextAvailable}">
+                                        <fieldset class="mt-3 mb-0" data-csseo-alt-text
+                                                  data-file-uid="{image.originalResource.uid}"
+                                                  data-error="{f:translate(key: 'module.file.ai.error.generationFailed', extensionName: 'cs_seo')}"
+                                                  data-use-label="{f:translate(key: 'module.file.ai.use', extensionName: 'cs_seo')}">
+                                            <legend class="visually-hidden"><f:translate key="module.file.ai.heading" extensionName="cs_seo"/></legend>
+                                            <button type="button" class="btn btn-default" data-alt-text-generate aria-describedby="csseo-alt-text-help">
+                                                <span data-alt-text-icon><core:icon identifier="actions-lightbulb" size="small"/></span>
+                                                <span data-alt-text-spinner hidden="hidden"><core:icon identifier="spinner-circle" size="small"/></span>
+                                                <f:translate key="module.file.ai.generate" extensionName="cs_seo"/>
+                                            </button>
+                                            <div id="csseo-alt-text-help" class="form-description"><f:translate key="module.file.ai.help" extensionName="cs_seo"/></div>
+                                            <p class="mb-0" role="status" aria-live="polite" data-alt-text-status>
+                                                <span data-alt-text-loading hidden="hidden"><f:translate key="module.file.ai.loading" extensionName="cs_seo"/></span>
+                                                <span data-alt-text-ready hidden="hidden"><f:translate key="module.file.ai.ready" extensionName="cs_seo"/></span>
+                                                <span data-alt-text-selected hidden="hidden"><f:translate key="module.file.ai.selected" extensionName="cs_seo"/></span>
+                                            </p>
+                                            <p class="alert alert-danger mt-2" role="alert" data-alt-text-error hidden="hidden"></p>
+                                            <ol class="list-unstyled mb-0" data-alt-text-suggestions></ol>
+                                        </fieldset>
+                                    </f:if>
                                 </f:form>
                             </div>
-                            <div class="csseo-card__col">
+                            <div class="csseo-card__col csseo-card__col--image">
                                 <div class="csseo-card__image__wrapper">
                                     <f:image image="{image}" maxWidth="600" maxHeight="380" class="csseo-card__image"/>
                                 </div>

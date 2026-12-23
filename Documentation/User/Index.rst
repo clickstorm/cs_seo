@@ -112,6 +112,23 @@ Structured Data (JSON-LD)
         `More information <https://developers.google.com/search/docs/guides/intro-structured-data>`_
 
 
+.. _user-ai-alt-text:
+
+Alt text suggestions
+--------------------
+
+If your administrator has set up AI support, the module *Media > Files SEO* shows the button
+*Generate alt text suggestions* below the alternative text field.
+
+#. Click the button and wait a moment. Five suggestions appear below the field.
+#. Click a suggestion to copy it into the alternative text field. The chosen suggestion is highlighted.
+   You can pick another one or edit the text manually at any time.
+#. Check that the text describes the image correctly, then save as usual (*Save and go on*).
+   Nothing is saved automatically.
+
+Please note that the image is sent to an AI service to create the suggestions. If the button is missing or an
+error is shown, ask your administrator to check the AI configuration.
+
 .. _user-faq:
 
 FAQ

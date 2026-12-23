@@ -18,10 +18,14 @@
 		"typo3/cms-seo": "^14.3"
 	},
 	"require-dev": {
+		"b13/aim": "^0.5.1",
 		"ergebnis/composer-normalize": "^2.52",
 		"phpstan/phpstan": "*",
 		"typo3/coding-standards": "*",
 		"typo3/testing-framework": "*"
+	},
+	"suggest": {
+		"b13/aim": "^0.5.1 for AI-powered alt text suggestions in the File SEO module"
 	},
 	"replace": {
 		"clickstorm/cs_seo": "self.version",

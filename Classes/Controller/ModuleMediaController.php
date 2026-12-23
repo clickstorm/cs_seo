@@ -3,6 +3,7 @@
 namespace Clickstorm\CsSeo\Controller;
 
 use Clickstorm\CsSeo\Domain\Model\Dto\FileModuleOptions;
+use Clickstorm\CsSeo\Service\Ai\AltTextGenerator;
 use Clickstorm\CsSeo\Service\Backend\FormService;
 use Clickstorm\CsSeo\Utility\ConfigurationUtility;
 use Clickstorm\CsSeo\Utility\DatabaseUtility;
@@ -67,6 +68,7 @@ class ModuleMediaController extends AbstractModuleController
         private readonly FlashMessageService $flashMessageService,
         private readonly IconFactory $iconFactory,
         protected readonly UriBuilder $backendUriBuilder,
+        private readonly AltTextGenerator $altTextGenerator,
     ) {
         parent::__construct($pageRenderer, $moduleTemplateFactory, $componentFactory);
     }
@@ -91,6 +93,7 @@ class ModuleMediaController extends AbstractModuleController
             '@typo3/backend/context-menu.js',
             '@typo3/backend/notification.js',
             '@typo3/backend/info-window.js',
+            '@clickstorm/cs-seo/AltTextSuggestions.js',
         ];
 
         if ($this->storageUid !== 0) {
@@ -184,6 +187,7 @@ class ModuleMediaController extends AbstractModuleController
                         'offset' => $this->offset,
                         'editForm' => $editForm,
                         'image' => $files[0],
+                        'aiAltTextAvailable' => $formService->errorC === 0 && $this->altTextGenerator->isAvailable(),
                     ]);
                 } else {
                     $this->moduleTemplate->assign('error', 'no_access');
